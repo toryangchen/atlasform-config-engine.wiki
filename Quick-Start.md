@@ -1,5 +1,7 @@
 本页用于帮助你在本地 10 分钟内跑通项目。
 
+在线 Demo（无需本地环境）：https://toryangchen.github.io/atlasform-config-engine/
+
 ## 1. 前置依赖
 - Node.js 22+
 - pnpm 10+
